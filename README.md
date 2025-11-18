@@ -1,4 +1,4 @@
-Copiar Buffer en proceso actual o Remoto usando ReadProcessMemory
+Copiar Buffer en proceso actual usando ReadProcessMemory
 
 BOOL ReadProcessMemory(
   [in]  HANDLE  hProcess,
